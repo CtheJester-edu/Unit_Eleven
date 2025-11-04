@@ -1,11 +1,6 @@
-def main():
-    degree = input("Please input the degrees of rotation:")
-    degree = int(degree)
-    final = reduce(degree)
-    if final == None:
-        print("Error Invalid Input")
-    else:
-        print(f'Final angel is {final} degrees.')
+# Code by Caleb Grusendorf
+#11/4/2025
+#This code is a function meant to reduce a degree input by removing all multipuls of 360. Can also resolve negative degrees.
 
 def reduce(rotation):
     try:
